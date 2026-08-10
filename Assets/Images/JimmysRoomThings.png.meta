@@ -1,0 +1,281 @@
+fileFormatVersion: 2
+guid: b83c7dca14450cb46900d51b3be39635
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8217048780930494048
+    second: Carpet
+  - first:
+      213: 6949220020664654733
+    second: Bed
+  externalObjects: {}
+  serializedVersion: 11
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  applyGammaDecoding: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Lamp
+      rect:
+        serializedVersion: 2
+        x: 5811
+        y: 7217
+        width: 3193
+        height: 1643
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c6a61f82fc6a5b4f0800000000000000
+      internalID: -813560748995155348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Closet
+      rect:
+        serializedVersion: 2
+        x: 9350
+        y: 2843
+        width: 2950
+        height: 3936
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e632d435e3bc78100800000000000000
+      internalID: 110280184439841646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Painting
+      rect:
+        serializedVersion: 2
+        x: 4042
+        y: 4644
+        width: 4322
+        height: 2044
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88d0abe3a92ee24c0800000000000000
+      internalID: -4310258641241764472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bedside_table
+      rect:
+        serializedVersion: 2
+        x: 3157
+        y: 2996
+        width: 5837
+        height: 1434
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 40646a7e9df13a5a0800000000000000
+      internalID: -6511325615492807164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Carpet
+      rect:
+        serializedVersion: 2
+        x: 6277
+        y: 0
+        width: 6670
+        height: 2843
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -3335, y: -1421.5}
+        - {x: -2483, y: 88.5}
+        - {x: -1506, y: 946.5}
+        - {x: -384, y: 1421.5}
+        - {x: 1750, y: 1421.5}
+        - {x: 2662, y: 1334.5}
+        - {x: 3184, y: -1421.5}
+      physicsShape:
+      - - {x: -3335, y: -1421.5}
+        - {x: -1711, y: 1229.5}
+        - {x: 694, y: 1421.5}
+        - {x: 2201, y: 1421.5}
+        - {x: 2794, y: 1273.5}
+        - {x: 3335, y: -1421.5}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a1d4966bad27fd80800000000000000
+      internalID: -8217048780930494048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bed
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 246
+        width: 7833
+        height: 4093
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 2407.5, y: -2046.5}
+        - {x: -3916.5, y: -2046.5}
+        - {x: -3916.5, y: 1096.5}
+        - {x: -1374.5, y: 1942.5}
+        - {x: -770.5, y: 2008.5}
+        - {x: -750.5, y: 698.5}
+        - {x: 2946.5, y: 672.5}
+        - {x: 3827.5, y: 671.5}
+        - {x: 3856.5, y: 240.5}
+        - {x: 3254.5, y: -757.5}
+        - {x: 3108.5, y: -1359.5}
+      physicsShape:
+      - - {x: -3916.5, y: -2046.5}
+        - {x: -3916.5, y: 1024.5}
+        - {x: -1524.5, y: 1978.5}
+        - {x: -790.5, y: 2046.5}
+        - {x: -739.5, y: 721.5}
+        - {x: 1840.5, y: 695.5}
+        - {x: 3831.5, y: 665.5}
+        - {x: 3865.5, y: 302.5}
+        - {x: 2497.5, y: -2044.5}
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8bdfbd4ac6907060800000000000000
+      internalID: 6949220020664654733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
